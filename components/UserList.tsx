@@ -44,25 +44,26 @@ const UserList = () => {
 
 
   return (
-    <ul className='space-y-2'>
+    <ul className='space-y-10 grid grid-cols-2 ml-90'>
            {
              userList.map((user) => (
-                 <li key={user.name} className='flex items-center gap-3 rounded-sm border border-zinc-200 bg-white px-4 py-3'>
+                
+                 <li key={user.name} className='flex justify-center items-center just gap-3 rounded-sm border border-zinc-200 bg-white px-4 py-3 w-170 h-100'>
 
                     <Image 
                             src="/avatar-placeholder.jpg"
                             alt="Default Avatar"
                             width={612}
                             height={612}
-                            className='h-10 w-10 rounded-sm'
+                            className='h-50 w-50 rounded-sm'
                     
                     
                     />
-                 
-                  <span className='font-medium text-zinc-900'>{user.name}</span>
+                 <div className='grid mr-40'>
+                  <span className='font-bold text-zinc-900'>{user.name}</span>
                   <span className='font-medium text-zinc-900'>{user.email}</span>
                   <span className='font-medium text-zinc-900'>{user.company.name}</span>
-
+                </div>
 
 
                  </li>
