@@ -9,19 +9,19 @@ import Image from "next/image"; // -------------> this grabs an image for use
 
 const UserList = () => {
 
-    const [userList, setUserList] = useState<Users[]>([]);
-    const [loading, setLoading] = useState(true);
+    const [userList, setUserList] = useState<Users[]>([]); // this is using useState to set the users on the page to empty on load
+    const [loading, setLoading] = useState(true); // this is using useState to set loading to true
     
 
     useEffect(() => {
          const loadUsers = async () => {
-            const data = await getUsers();
+            const data = await getUsers(); // <------------------this function is for loading the list of users it awaits the getUsers function then it overrides the setUserList so that the users appear
 
             setUserList(data);
-            setLoading(false);
+            setLoading(false); // ------------------- this sets loading to false which gets rid of the Loading Staff.......... on line 29
          }
 
-         loadUsers();
+         loadUsers(); // this is calling the loadUsers function
     }, []);
 
 
