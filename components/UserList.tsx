@@ -23,7 +23,7 @@ const UserList = () => {
 
 
     if (loading) {
-        return <p className='text-zinc-500'>Loading Staff......</p>
+        return <p className='text-zinc-500 text-center text-4xl'>Loading Staff......</p>
     }
 
     if (userList.length === 0) {
