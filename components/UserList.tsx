@@ -1,8 +1,11 @@
+// `use client` allows us to put this data on the page
 "use client";
-import { getUsers } from '@/lib/users';
-import { Users } from '@/types/user'
-import  { useEffect, useState } from 'react'
-import Image from "next/image";
+
+// these imports are for enabling use of each of these in this file
+import { getUsers } from '@/lib/users'; // -->  this is getting the getUsers function which is our fetch
+import { Users } from '@/types/user' // ----------> this grabs our interface
+import  { useEffect, useState } from 'react' // ----------------------->  this allows us to use `useEffect` and `useState`
+import Image from "next/image"; // -------------> this grabs an image for use
 
 const UserList = () => {
 
