@@ -26,11 +26,11 @@ const UserList = () => {
 
 
     if (loading) {
-        return <p className='text-zinc-500 text-center text-4xl'>Loading Staff......</p>
+        return <p className='text-zinc-500 text-center text-4xl'>Loading Staff......</p> // this shows on page when loading = true
     }
 
     if (userList.length === 0) {
-        return <p className='text-zinc-500'>No Staff Came Back</p>
+        return <p className='text-zinc-500'>No Staff Came Back</p> // this shows on the page when no data returned
     }
 
 
@@ -45,7 +45,7 @@ const UserList = () => {
 
 
 
-
+// this section returns HTML specifically an unordered list/ cards with our information on them, styled how specified with tailwind
   return (
     <ul className='space-y-10 grid grid-cols-2 ml-90'>
            {
@@ -85,4 +85,4 @@ const UserList = () => {
   )
 }
 
-export default UserList
+export default UserList // this exports userList component for use in page.tsx
